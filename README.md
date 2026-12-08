@@ -30,4 +30,3 @@ taskkill /F /IM pythonw.exe & reg delete "HKCU\Software\Microsoft\Windows\Curren
 **Nur Mohammad Manik** — Developer, 19IO.COM, Dhaka, Bangladesh
 
 - GitHub: https://github.com/nurmohammodmanik
-- Facebook: https://www.facebook.com/profile.php?id=61594078401697
