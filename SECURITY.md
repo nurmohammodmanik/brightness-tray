@@ -41,6 +41,9 @@ These two settings are the real lock and only the owner can turn them on:
 
 1. **Two-factor authentication (2FA)** on the GitHub account — so nobody can
    sign in as the owner even with a stolen password.
-2. **Branch protection for `main`** — Settings → Branches → Add rule:
-   "Require a pull request before merging" and "Block force pushes".
-   Then even the owner cannot push a change by accident without a review step.
+2. **Branch ruleset for `main`** (set 2026-12-09) — Settings → Rules →
+   Rulesets, targeting the `main` branch, enforcement Active:
+   "Restrict deletions", "Block force pushes", and "Require a pull request
+   before merging". Direct pushes to `main` are blocked for everyone except
+   actors the owner lists in the ruleset's Bypass list (Always allow).
+   Only the owner can change the ruleset or its bypass list.
